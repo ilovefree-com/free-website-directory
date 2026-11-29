@@ -191,6 +191,7 @@
 -   [GraphPaper](https://incompetech.com/graphpaper/) - PDF Graphs
 -   [OpenSign](https://github.com/OpenSignLabs/OpenSign) - PDF Signature Tools
 -   [PDF Bookmark Editor](https://mrfragger.github.io/pdf-bookmark-editor/)
+-   [PDF Fan – Insertar páginas en PDF](https://pdf.fan/es/insertar-paginas-pdf/) - Insert pages from a second PDF at a chosen position (free, browser-based, Spanish)
 -   [PDF Fixer](https://pdffixer.com/) - Repair Damaged PDFs
 -   [PDFEncrypt](https://pdfencrypt.net/) - PDF File Encryption
 -   [PDFGrep](https://pdfgrep.org/) - PDF Text Search
