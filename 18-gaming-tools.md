@@ -171,6 +171,8 @@
 
 #### Git Gud
 
+-   [Warhounds Wiki](https://warhounds.org/) - Free player guides and class references for the 2026 Warhounds PC game
+
 -   [Aim400kg](https://aim400kg.com/) - Aim Training
 -   [Before I Play](https://beforeiplay.com/) - Tips for any Game
 -   [GamingSmart](https://gamingsmart.com/) - Game Sensitivity Converters / Tools
