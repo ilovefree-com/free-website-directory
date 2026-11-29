@@ -568,6 +568,8 @@
 
 ### Browser Games
 
+-   [Kingdom Merge 2048](https://questhub.uk/games/kingdom-merge-2048) - Free browser puzzle about merging buildings on a 4×4 board
+
 -   [Allchemy](https://allchemy.io/) - Infinite Item Crafting Games
 -   [Marble Blast Gold Web](https://marbleblast.vaniverse.io/) - Browser Marble Blast
 -   [Mario Kart PC](https://mkpc.malahieude.net/mariokart.php) - Browser SNES Style Mario Kart / Multiplayer / Custom Maps
