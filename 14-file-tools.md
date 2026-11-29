@@ -75,6 +75,7 @@
 -   [text2img](https://master.ayra.ch/text2img/) - Local NFO Files to Image Converter
 -   [videoutils](https://www.videoutils.com/) - Online / File Converter / 500MB
 -   [Xconvert](https://www.xconvert.com/) - Online / File Converter / 400MB
+-   [GLB to STL Converter](https://trellis2.com/glb-to-stl) - Free, in-browser 3D mesh conversion / no account / 50 MB
 
 #### File Managers
 
