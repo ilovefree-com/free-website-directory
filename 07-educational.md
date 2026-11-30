@@ -207,6 +207,7 @@
 -   [Seeing Theory](https://seeing-theory.brown.edu/) - Statistics & Probability Tutorials
 -   [SequenceDB](https://sequencedb.net/) - Sequence Machine
 -   [Terence Tao Research](https://terrytao.wordpress.com/) - Mathematical Research
+-   [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Free Lean 4 Proof Review Exercises (no account required)
 -   [Wolfram MathWorld](https://mathworld.wolfram.com/) - Mathematics Encyclopedias
 
 #### Engineering
