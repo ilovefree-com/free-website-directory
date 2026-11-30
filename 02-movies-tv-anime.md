@@ -587,6 +587,7 @@
 -   [Hayase](https://hayase.watch/) - Torrent Streaming App / Extensions / Wiki
 -   [KPFire](https://linktr.ee/kpfire) - Firestick App Index
 -   [Launcher Manager](https://xdaforums.com/t/app-firetv-noroot-launcher-manager-change-launcher-without-root.4176349/) - Change Default Launcher
+-   [Linkstreams](https://linkstreams.app/) - Free Android TV player that shares Stremio addon collections by code and keeps watch history on each device.
 -   [Nova Video Player](https://github.com/nova-video-player/aos-AVP) - Android TV Video / Media Player
 -   [S0undTV](https://github.com/S0und/S0undTV) - Twitch Player
 -   [Serenity Android](https://github.com/NineWorlds/serenity-android) - Emby Android TV App
