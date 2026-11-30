@@ -369,6 +369,7 @@
 
 #### Online Editors
 
+-   [CutoutUp](https://cutoutup.com/) - Remove portrait video backgrounds in the browser and export transparent WebM; limited free local processing
 -   [Mastershot](https://mastershot.app/) - Requires Sign-Up
 -   [Pikimov](https://pikimov.com/) - Use Edge or Chrome
 -   [wide.video](https://wide.video/)
