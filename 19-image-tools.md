@@ -613,6 +613,7 @@
 
 #### Image to Text / OCR
 
+-   [OCRMind](https://ocrmind.com/) - Local browser OCR for images, with editable text and Word or Markdown export
 -   [Capture2Text](https://capture2text.sourceforge.net/) - OCR Desktop Apps
 -   [ImageToText](https://www.imagetotext.info/) - Online OCR
 -   [Text Grab](https://github.com/TheJoeFin/Text-Grab) - Minimal OCR Windows Tool
