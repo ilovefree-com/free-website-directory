@@ -1158,6 +1158,7 @@
 -   [Cal.com](https://cal.com/) - Business / Work Schedule Calendar
 -   [LettuceMeet](https://lettucemeet.com/) - Event Date Organizing
 -   [Countdowns](https://www.countdowns.live/) - Create Custom Countdowns
+-   [Friends Advent Calendar](https://friendsadventcalendar.org/) - Create a free Advent calendar that friends fill with notes, photos, and links. No account required.
 -   [Gantt](https://github.com/neuronetio/gantt-schedule-timeline-calendar) - Calendar
 -   [GanttProject](https://www.ganttproject.biz/) - Project Scheduling App
 -   [Luma](https://lu.ma/) - Search or Post Local Events
