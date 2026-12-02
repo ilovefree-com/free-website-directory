@@ -248,6 +248,7 @@
 -   [FireAnime](https://fireani.me/) - Sub
 -   [⁠GojoStream](https://www.modsyndicate.com/) - Sub / Dub
 -   [⁠JustAnime](https://justanime.to/) - Sub / Dub / Auto-Next / Mirrors
+-   - [JustAnime](https://justanime.live/) - Sub / Dub
 -   [Kawaii Anime](https://kawaii-anime.com/) - Sub / Dub
 -   [⁠Kiroku](https://kiroku.my/) - Sub / Dub
 -   [KissAnime](https://kissanime.com.ru/) - Sub / Dub / Auto-Next / Clones
