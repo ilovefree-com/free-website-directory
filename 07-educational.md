@@ -701,6 +701,7 @@
 -   [ProducerLibrary](https://producerlibrary.carrd.co/) - Audio Production Tutorials
 -   [ScoreCloud](https://scorecloud.com/) - Chord Detection / Transcriber
 -   [Sight Singing Factory](https://www.sightreadingfactory.com/) - Sight Singing Practice
+-   [Teach a String Crossing in Five Minutes](https://a442.org/teachers) - A free two-bar violin lesson on crossing from the D string to A, with finger numbers and a downloadable MusicXML score.
 -   [TrueToneGuitar](https://www.truetoneguitar.co.uk/tools/guitar-practice-routine-generator) - Guitar Tools
 -   [Tuner Ninja](https://tuner.ninja/) - Instrument Tuner
 -   [Ultimate Guitar](https://www.ultimate-guitar.com/) - Guitar Tabs
