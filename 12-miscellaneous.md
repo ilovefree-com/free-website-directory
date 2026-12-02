@@ -1155,6 +1155,7 @@
 
 #### Calendars / Events
 
+-   [Advent With Friends](https://adventwithfriends.tools/) - Free 24-door Christmas countdown that friends fill with notes through one shared link; no account required.
 -   [Cal.com](https://cal.com/) - Business / Work Schedule Calendar
 -   [LettuceMeet](https://lettucemeet.com/) - Event Date Organizing
 -   [Countdowns](https://www.countdowns.live/) - Create Custom Countdowns
