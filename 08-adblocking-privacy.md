@@ -384,6 +384,7 @@
 
 -   [CheckSocks5](https://checksocks5.com/) - SOCKS5 Proxy Checker
 -   [Delusionz](https://delusionz.xyz/)
+-   [GimmeProxy](https://gimmeproxy.com/free-proxy-list) - Browse recently checked public proxies by country and protocol. The API allows 50 keyless requests per IP per day.
 -   [Google Translate](https://translate.google.com/)
 -   [Knaben.info](https://knaben.info/) - Torrent Site Proxies
 -   [Phantom](https://phantom.lol/)
