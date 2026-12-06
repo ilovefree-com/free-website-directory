@@ -792,6 +792,7 @@
 -   [Dungeon Map Doodler](https://dungeonmapdoodler.com/) - Dungeon & Terrain Map Editor
 -   [Dungeon Scrawl](https://www.dungeonscrawl.com/) - Dungeon Mapmaking Editor
 -   [DungeonFog](https://www.dungeonfog.com/) - Advanced TTRPG Map Editor / Requires Sign-Up
+-   [FantasyGen](https://fantasygen.net/) - AI fantasy map generator with a free no-sign-up Token Maker and Battle Map Printer; new accounts also get 1 free standard-resolution map plus 1 free edit / Requires Sign-Up
 -   [Inkarnate](https://inkarnate.com/) - Fantasy Map Editor / Requires Sign-Up
 -   [Inkwell Ideas](https://inkwellideas.com/) - RPG Software & Accessories
 -   [Map Generator](https://emptybuttons.itch.io/map-generator) - TTRPG Map Editors
