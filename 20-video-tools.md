@@ -107,6 +107,7 @@
 -   [MP4Compress](https://www.mp4compress.com/) - Compress / 500MB
 -   [Restream Tools](https://restream.io/tools) - Converter
 -   [Rotato](https://tools.rotato.app/) - Compress / 2GB
+-   [Squishr](https://squishr.app/) - Browser-local video compressor / no upload / no watermark / free
 -   [Video Express Converter](https://vc.germanov.dev/)
 -   [VideoConverter](https://www.movavi.com/video-converter/) - Converter
 -   [VideoSmaller](https://www.videosmaller.com/) - Compress / 500MB
