@@ -381,6 +381,7 @@
 -   [LoopVid](https://loopvid.kastden.org/) - Loop Videos
 -   [Omniclip](https://omniclip.app/)
 -   [Panzoid](https://panzoid.com/)
+-   [SoundStickerHub](https://soundstickerhub.com/) - Add audio to photos, GIFs, or clips and export MP4 for WhatsApp stickers
 -   [⁠Tooscut](https://tooscut.app/)
 -   [Video Cutter](https://video-cutter-js.com/)
 -   [Video2Edit](https://www.video2edit.com/) - Multitool
