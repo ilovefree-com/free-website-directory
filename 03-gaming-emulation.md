@@ -822,6 +822,7 @@
 
 #### Strategy
 
+-   [Hidden Flag Play](https://hiddenflagplay.com/) - Free 6×6 hidden-piece strategy game against the computer / Capture the flag / No download
 -   [OpenFront](https://openfront.io/) - Conquest / War Style Games
 -   [Super Auto Pets](https://teamwood.itch.io/super-auto-pets) - Pet Battle Game / Resources
 -   [⁠Feudal Wars](https://feudalwars.net/) - Browser-Based RTS
