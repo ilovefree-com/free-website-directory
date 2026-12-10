@@ -507,6 +507,7 @@
 -   [⁠BetterBahn](https://github.com/l2xu/betterbahn) - Train Changeover App
 -   [Boerse](https://boerse.am/) - German Data Sharing Discussion Forum
 -   [F-Online](https://app.f-online.at/) - Austrian Driving License Learning App
+-   [NettoLab](https://nettolab.app/) - Gross-to-Net Salary Calculators (DE / IT / FR)
 -   [Signsuisse](https://www.sgb-fss.ch/signsuisse/) - German Sign Language Dictionaries / Learning
 -   [WiiDatabase](https://wiidatabase.de/) - Nintendo Homebrew
 -   [xrel](https://www.xrel.to/) - Scene Release / P2P Tracker
