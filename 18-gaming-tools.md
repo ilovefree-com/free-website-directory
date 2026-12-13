@@ -899,6 +899,7 @@
 -   [cheeseburger's GTA Mods](https://cheeseburgersmod.blogspot.com/) - GTA Mobile Mods
 -   [FiveM](https://fivem.net/) - Modded GTAV Servers / Requires Legit Copy
 -   [Gillian's GTA](https://gillian-guide.github.io/) - GTA IV Modding Guide
+-   [Vodka GTA](https://vodkagta.com/#checker) - Free PC hardware and VRAM checker, compatibility notes, and settings guide for the Vodka compatibility layer
 -   [GTA Cars](https://gtacars.net/) - GTA Car Database / Stats
 -   [GTA Connected](https://gtaconnected.com/) - Multiplayer Mod / GTA III, IV, VC, SA
 -   [GTA Downgraders](http://downgraders.rockstarvision.com/) - GTA Game Downgraders
