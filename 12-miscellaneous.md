@@ -277,6 +277,7 @@
 -   [FindFright](https://frightfind.com/) - Spooky Attractions / Walkthroughs
 -   [⁠Ikuyo](https://ikuyo.kenrick95.org/) - Trip / Travel Planning
 -   [⁠IMAX Guide](https://143190.xyz/) - Database of IMAX Theatres
+-   [PlaneSeatMap](https://planeseatmap.com/) - Hand-Drawn Aircraft Seat Maps / Best & Avoid Seats
 -   [Seat61](https://www.seat61.com/) - Train Travel Guide
 -   [SitInShade](https://sitinshade.com/) - Avoid the Sun While Traveling
 -   [⁠StationView](https://stationview.app/) - Live UK Train Schedule / Tracker
