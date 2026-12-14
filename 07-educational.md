@@ -1461,6 +1461,7 @@
 -   [⁠Paper Trails](https://www.papertrailshq.com/) - Academic Article / Paper Trackers
 -   [Papertag](https://www.papertag.app/) - Attach Digital Content to Paper
 -   [PLText](https://pltext.com/) - Plagiarism Checkers
+-   [PixTomo](https://pixtomo.com/) - Free Virtual Study Rooms with Independent Timers / No Camera or Sign-Up
 -   [Publish or Perish](https://harzing.com/resources/publish-or-perish) - Citation Analyzer
 -   [SciSpace](https://scispace.com/) - Research Chatbot
 -   [Scrible](https://www.scrible.com/) - Research / Writing Platform
