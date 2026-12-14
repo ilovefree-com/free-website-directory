@@ -520,6 +520,7 @@
 -   [Follower Bridge](https://github.com/kawamataryo/sky-follower-bridge) - Import Following from Twitter/X
 -   [Tuisky](https://github.com/sugyan/tuisky) - TUI Client
 -   [Twitter/X Import](https://tangled.org/marcomaroni.it/twitter-to-bluesky) - Import Tweets from Twitter/X
+-   [Veto](https://ve2.app/) - Read public Bluesky posts and hide repeat stories without signing in
 
 ### Facebook Tools
 
