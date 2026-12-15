@@ -590,6 +590,7 @@
 
 #### Image Converters
 
+-   [Toolpix](https://toolpixlab.com/) - In-browser image toolkit / HEIC, JPG, WebP, PNG conversion and editing, no upload
 -   [Converseen](https://converseen.fasterland.net/)
 -   [Convertmyimage](https://convert-my-image.com/)
 -   [ImageConvert](https://imageconvert.org/)
