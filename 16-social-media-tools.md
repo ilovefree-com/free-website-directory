@@ -544,6 +544,7 @@
 -   [Image Counter](https://openuserjs.org/scripts/darkred/Instagram_-_visible_images_counter) - Count Page Images
 -   [InstaAddict](https://github.com/Androz2091/instaddict) - Instagram Addiction Test
 -   [Instagram Experiments Guide](https://github.com/daniiii5/Public-Guide)
+-   [igtrackr](https://igtrackr.com) - Instagram Follower Tracker / Analytics / Free Account / 1 Analysis per Day
 -   [InstagramUnfollowers](https://davidarroyo1234.github.io/InstagramUnfollowers/) - Check Who Follows Back
 -   [KittyGram](https://kittygr.am/) - Instagram Frontends
 -   [⁠ReelSave](https://reelsave.app/) - Instagram Video / Audio Downloader
