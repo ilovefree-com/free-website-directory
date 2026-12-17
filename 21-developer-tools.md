@@ -244,7 +244,7 @@
 -   [Dev Scraping APIs](https://github.com/cporter202/scraping-apis-for-devs) - ⁠Scraping APIs for Developers
 -   [discord-api-libs](https://github.com/Apacheli/discord-api-libs) - Community Libraries for Discord API
 -   [FastAPI](https://fastapi.tiangolo.com/) - API Framework
--   [Free LLM API Resources](https://github.com/cheahjs/free-llm-api-resources) - LLM / AI API Indexes
+-   [Free LLM API Resources](https://github.com/mnfst/awesome-free-llm-apis) - LLM / AI API Indexes
 -   [GOA PsyTrance Livesets](https://rentry.co/FMHYB64#goa-psytrance-livesets) - DJ Livesets
 -   [HTTPie](https://httpie.io/) - Test REST, GraphQL, and HTTP APIs
 -   [InstantAPIs](https://github.com/csharpfritz/InstantAPIs) - API Endpoint Generator
@@ -493,7 +493,7 @@
 
 -   [⁠CodeRabbit](https://www.coderabbit.ai/) - Pull Request Reviews / Feedback
 -   [⁠Code2prompt](https://github.com/mufeedvh/code2prompt) - Codebase To LLM Prompt
--   [Free LLM API Resources](https://github.com/cheahjs/free-llm-api-resources) - LLM / AI API Indexes
+-   [Free LLM API Resources](https://github.com/mnfst/awesome-free-llm-apis) - LLM / AI API Indexes
 -   [Gitingest](https://gitingest.com/) - GitHub Repo To Prompt Text
 -   [Pieces](https://pieces.app/) - Multi-LLM Coding Search Engine
 -   [Skills](https://skills.sh/) - Add Capabilities to AI Agents
