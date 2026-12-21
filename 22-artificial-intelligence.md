@@ -338,6 +338,7 @@
 -   [promptfoo](https://www.promptfoo.dev/) - Prompt Playgrounds
 -   [Tensor Trust](https://tensortrust.ai/) - Prompting Skill Games
 -   [The Big Prompt Library](https://github.com/0xeb/TheBigPromptLibrary) - Prompt Directory
+-   [Claude Motion Video Examples](https://cmotionvideo.com/examples) - Search and filter video examples and read available prompts for free without signing in. Generating new videos costs extra.
 
 ### AI Indexes
 
