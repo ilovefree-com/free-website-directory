@@ -612,6 +612,7 @@
 -   [The Multiverse](https://across-multiverse.com/) - Universe Exploration Game Across
 -   [The Race](https://therace.montblanclegend.com/) - Driving Game
 -   [You Have Not Died Of Dysentery](https://woe-industries.itch.io/you-have-not-died-of-dysentery) - Oregon Trail with Alt Dysentery Mechanics
+-   [BlockCutPuzzle](https://blockcutpuzzle.com/) - Original 3D clay cut-and-fit browser puzzle game with 30 free levels and a daily puzzle
 
 #### Multi-Game Sites
 
