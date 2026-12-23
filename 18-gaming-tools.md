@@ -76,6 +76,7 @@
 -   [⁠dxvk-gplasync](https://gitlab.com/Ph42oN/dxvk-gplasync/) - DXVK Fork w/ Async / Vulkan-Based Direct3D / Stutter Reduction
 -   [DxWnd](https://sourceforge.net/projects/dxwnd/) - Play Fullscreen Only Games in Window
 -   [Fraps](https://fraps.com/) - FPS Monitors
+-   [LeanFPS](https://leanfps.com/) - Windows Frame Time & 1% Low Monitor / Free Core, Optional Pro
 -   [GPU Tweak III](https://www.asus.com/campaign/GPU-Tweak-III/index.php) - Overclocking Tools / Guide
 -   [Nvidia Overclocking](https://github.com/LunarPSD/NvidiaOverclocking/blob/main/Nvidia%20Overclocking.md) - Nvidia Overclocking Resources
 -   [Overclock](https://www.overclock.net/) - Overclocking Forum
