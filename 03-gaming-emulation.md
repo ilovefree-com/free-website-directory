@@ -571,6 +571,7 @@
 -   [Allchemy](https://allchemy.io/) - Infinite Item Crafting Games
 -   [Marble Blast Gold Web](https://marbleblast.vaniverse.io/) - Browser Marble Blast
 -   [Mario Kart PC](https://mkpc.malahieude.net/mariokart.php) - Browser SNES Style Mario Kart / Multiplayer / Custom Maps
+-   [Ported2Browser.sbs](https://ported2browser.sbs/collections/play-here/) - Browser games with desktop control checks and dated play notes
 -   [QWOP](https://www.foddy.net/Athletics.html) - Ragdoll Running Game
 -   [Slope Plus](https://coweggs.itch.io/slope-plus) - Downhill Ball Game
 -   [The World's Biggest Pac-Man](https://worldsbiggestpacman.com/) - Infinite Custom Pac-Man
