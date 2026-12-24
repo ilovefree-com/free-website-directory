@@ -399,6 +399,7 @@
 -   [HungerMap](https://hungermap.wfp.org/) - Global Hunger Map
 -   [kepler.gl](https://kepler.gl/) - Geospatial Analysis Tool
 -   [MarineTraffic](https://www.marinetraffic.com/) - Live Ship Trackers
+-   [Sea Distance Calculator](https://seadistancecalculator.com/) - Calculate port-to-port nautical miles and estimate sailing time and arrival for free without an account.
 -   [MoveMap](https://www.movemap.io/) - North America Property Costs Map
 -   [Native Land](https://native-land.ca/) - Indigenous Territory Map
 -   [OCEARCH](https://www.ocearch.org/tracker/) - Shark Tracker
