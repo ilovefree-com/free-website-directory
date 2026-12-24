@@ -334,6 +334,7 @@
 -   [Fortelling](https://www.fortelling.app/) - Novel Plotting / Editing Workspaces
 -   [Gateway Forge](https://gatewayforge.com/) - Worldbuilding / Story Writing Apps
 -   [⁠Heavyweight](https://heavyweight.cc/) - Generate Important-Looking Letters
+-   [OpenMeWhen](https://openmewhen.app/) - Write and share up to six Open When letters in one link for free, without an account.
 -   [How to annotate literally everything](https://beepb00p.xyz/annotating.html) - Annotation Tools / Resources
 -   [Idyll](https://idyll-lang.org/editor) - Create Interactive Essays
 -   [Infinite Story](https://infinite-story.com/) - Collaborative Writing / Feedback
