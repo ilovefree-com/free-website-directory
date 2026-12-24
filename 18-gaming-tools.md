@@ -28,6 +28,7 @@
 -   [⁠Interpreter](https://github.com/bquenin/interpreter) - Game Live Translators
 -   [Keystrokes](https://www.deviantart.com/jaxoriginals/art/Keystrokes-v1-3-889349339) - Keystrokes Overlay
 -   [⁠Lets Play Index](https://www.letsplayindex.com/) - Index of Lets Plays / Longplays
+-   [Midway of Madness Compendium](https://midwaymadness.org/) - Unofficial Dota 2 Midway of Madness Run Advisor, Build Planner & Live Hero Tier List
 -   [MiiCharacters](https://www.miicharacters.com/) - Famous Mii Creation Guides
 -   [NIWA](https://www.niwanetwork.org/) - Nintendo Independent Wiki Alliance
 -   [PSNProfiles](https://psnprofiles.com/) - Trophy Guide / PSN Profile Viewer
