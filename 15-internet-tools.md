@@ -14,6 +14,7 @@
 -   [deploy-your-own-saas](https://github.com/Atarity/deploy-your-own-saas) - Self-Hosted Cloud Services
 -   [Namechk](https://namechk.com/) - Check Username Availability
 -   [Pake](https://github.com/tw93/Pake) - Turn Webpages into Desktop Apps
+-   [Radius Canvas](https://radiuscanvas.com/) - Free browser-based map measurement tools: draw a radius around any address to see area, ZIP codes and population inside, plus distance and acreage calculators. No signup required.
 -   [UsernameGenerator](https://usernamegenerator.com/) - Username Generator
 
 #### Network Tools
