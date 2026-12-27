@@ -35,7 +35,9 @@
 -   [WatchFlix](https://watchflix.to/) - Movies / TV / Anime / Auto-Next
 
 #### Single Server
-
+-   [BikiniFlix](https://bikiniflix.xyz/) - Movies / TV / Anime / Auto-Next / 4K
+-   [LeMovie](https://lemovie.site/) - Movies / TV / Anime / Auto-Next / 4K
+-   [NEPU](https://nepu.to/) - Movies / TV / Anime / Auto-Next / 4K / Status
 -   [EE3](https://ee3.me/) - Movies / Invite Codes: mpgh or 1hack / Requires Sign-Up
 -   [NEPU](https://nepu.to/) - Movies / TV / Anime / Auto-Next / 4K / Status
 -   [PonTv](https://pontv.to/)
