@@ -206,6 +206,7 @@
 -   [DPDF](https://dpdf.com/)
 -   [ILovePDF](https://www.ilovepdf.com/)
 -   [⁠itinypdf](https://itinypdf.com/) - Client-Side
+-   [ype.app](https://ype.app/) - Client-Side / Free browser tools for photos, PDFs, video and audio; files are processed locally on your device without upload or sign-in.
 -   [PDF2Go](https://www.pdf2go.com/)
 -   [PDFClear](https://www.pdfclear.com/) - Client-Side
 -   [PDFCraft](https://pdfcraft.devtoolcafe.com/) - Client-Side
