@@ -234,6 +234,7 @@
 -   [RPGCodex](https://rpgcodex.net/forums/) - RPG Database / Forum
 -   [Sega Retro](https://segaretro.org/) - Sega Game Database
 -   [SteamPeek](https://steampeek.hu/) - Indie Game Databases
+-   [Patchday Post Co-op Finder](https://gameshub2.com/multiplayer) - Same-Screen Player Counts by Platform and Group Size
 -   [SvenEvils Playground](https://store.steampowered.com/curator/8485829/) - Local Multiplayer Game Database
 -   [Tiny Best Selector](https://go.madsoxgames.com/selector/) - Random Retro Game Suggestions
 -   [Unseen64](https://www.unseen64.net/) - Cancelled / Lost Games
