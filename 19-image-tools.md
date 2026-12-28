@@ -290,6 +290,7 @@
 
 #### Free Assets
 
+-   [Xmas Backgrounds](https://xmasbackgrounds.com/) - Free Christmas wallpapers, video-call backgrounds, and simple browser editors
 -   [ae-project](https://ae-project.su/)
 -   [all\_psd](https://vk.com/all_psd)
 -   [AvaxGFX](https://avxgfx.com/)

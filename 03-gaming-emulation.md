@@ -402,6 +402,7 @@
 
 ### Puzzle Games
 
+-   [Duozzle Quiz](https://duozzle.com/) - Free browser quiz for two players with unlimited rounds and no account
 -   [Simon Tatham's Puzzles](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/) - Multiple Puzzle Games / Mobile
 -   [All The 2048](https://true65536.github.io/allthe2048/) - 2048 Puzzles
 -   [BreakLock](https://maxwellito.github.io/breaklock/) - Pattern Lock Game

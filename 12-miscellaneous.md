@@ -617,6 +617,7 @@
 
 #### Workout / Exercise
 
+-   [Pilates vs Yoga](https://pilatesvsyoga.com/) - Free side-by-side comparison and quiz for choosing between Pilates and yoga
 -   [/u/KNightNox Diagram](https://i.imgur.com/gEfyf0q.jpeg) - Zoomable Exercise Diagram
 -   [Boostcamp](https://www.boostcamp.app/) - Workout Trackers
 -   [DAREBEE](https://darebee.com/) - Workout Plans
@@ -1052,6 +1053,7 @@
 
 #### Price Tracking
 
+-   [Gym Dues Compare](https://gymduescompare.com/) - Free gym membership price and fee comparison for U.S. consumers
 -   [Dupe](https://dupe.com/) - Furniture Duplicate Deals Search
 -   [Keepa](https://keepa.com/) - Amazon Price Trackers / App
 -   [Music Software Deals](https://musicsoftwaredeals.com/) - Track Music Software Prices
@@ -1288,6 +1290,7 @@
 
 #### Interactive
 
+-   [Rolo8](https://rolo8.com/) - Free browser Magic 8 Ball simulator with yes/no answers and custom list draws
 -   [Genetic Cars 2](https://rednuht.org/genetic_cars_2/) - Random 2D Car Generator
 -   [Human Benchmark](https://humanbenchmark.com/) - Brain Games & Cognitive Tests
 -   [Sandboxels](https://neal.fun/sandboxels/) - Falling Sand Physics Sandbox
