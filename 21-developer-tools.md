@@ -633,6 +633,7 @@
 
 ### Web Dev Tools
 
+-   [HAR File Viewer](https://harfileviewer.com/) - Free local browser viewer for HAR request waterfalls, headers, and timings
 -   [Formulaer](https://formulaer.com/) - Form Builders
 -   [GoAccess](https://goaccess.io/) - Web Log Analyzer
 -   [PlayWright](https://playwright.dev/) - Browser Automation
