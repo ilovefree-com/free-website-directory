@@ -436,6 +436,7 @@
 
 -   [Grubiks](https://grubiks.com/) - Multi-Cube Types Simulators
 -   [Rubik's Cube Explorer](https://iamthecu.be/) - 3x3 Cube Simulator
+-   [CubeArena](https://cubearena.app/vi/play/rubiks-cube-1v1) - Race a friend in real time on the same 3x3 scramble without signing up.
 -   [FT Cube](https://shuantsu.github.io/ft_cube/) - Multi-Size Simulator & Net Generator
 -   [Maple Leaves Sim](https://filipeteixeira.com.br/mapleaves/) - Maple Leaf Cube Simulator
 -   [pCubes](https://twistypuzzles.com/forum/viewtopic.php?f=1&t=27054) - Multi-Cube Types App
