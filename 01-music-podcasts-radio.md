@@ -816,6 +816,9 @@
 
 #### Audio Editors
 
+-   [Slowed & Reverb](https://slowedandreverb.tools/) - Free browser tempo and reverb editor for audio you own or are authorized to edit; preview and export without an account.
+
+
 -   [OpenMPT](https://openmpt.org/) - Music Trackers
 -   [Reaper](https://www.reaper.fm/) - Digital Audio Workstations
 -   [Tenacity](https://tenacityaudio.org/) - Audio Editors
