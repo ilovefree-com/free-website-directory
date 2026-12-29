@@ -156,6 +156,7 @@
 
 #### Pixel Art
 
+-   [BeadSketch](https://beadsketch.art/easy-pixel-art-grid/) - Free pixel art grids and Perler bead pattern planning resource
 -   [Aseprite](https://github.com/aseprite/aseprite) - Pixel Art Editor / Guide
 -   [Piskel](https://www.piskelapp.com/) - Pixel Art Editor
 -   [Awesome Pixel Art](https://github.com/Siilwyn/awesome-pixel-art) - Pixel Art Resource Index
