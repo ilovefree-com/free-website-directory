@@ -341,6 +341,7 @@
 
 ### AI Indexes
 
+-   [FreeAI Go](https://www.freeaigo.com/) - Free English and Chinese AI resource directory with 80 curated entries, task search, free quotas and official provider links; free to browse without an account.
 -   [FutureTools](https://www.futuretools.io/?pricing-model=free) - AI Directory
 -   [Google Labs](https://labs.google/) - Google AI Experiments
 -   [⁠LLM Explorer](https://llm-explorer.com/) - LLM Databases / Indexes
