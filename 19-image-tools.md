@@ -104,6 +104,7 @@
 -   [PBNify](https://pbnify.com/) - Paint by Number Tool
 -   [PhotoFunia](https://photofunia.com/) - Photo Effects / Filters
 -   [PhotoJoiner](https://www.photojoiner.com/) - Collage Makers / Editors
+-   [LobbyClip photo layout](https://www.lobbyclip.com/#studio) - Free Browser-Local Two-Photo Branded PNG Layout / No Signup / Separate AI Video Is Paid
 -   [Rutt-Etra-Izer](https://airtightinteractive.com/demos/js/ruttetra/) - Scanned-line Images
 -   [⁠shabzefilters](https://shabzefilters.netlify.app/) - Image to ASCII Art
 -   [Text-Image](https://www.text-image.com/) - Text Image Generator
