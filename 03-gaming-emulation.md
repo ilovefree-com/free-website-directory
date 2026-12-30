@@ -815,6 +815,7 @@
 -   [Hordes.io](https://hordes.io/) - Browser MMORPG
 -   [Isleward](https://www.isleward.com/) - Browser RPG / Sign-Up Required
 -   [Kingdom of Loathing](https://www.kingdomofloathing.com/) - Comedy RPG
+-   [Lantern Dynasty](https://lanterndynasty.com/play/?utm_source=ilovefree&utm_medium=directory&utm_campaign=browser_launch) - Free Desktop Browser MMORPG / Co-op Hunts / Sign-Up Required / 16+ / Optional Purchases
 -   [Miniconomy](https://www.miniconomy.com/) - Economy Game
 -   [⁠OFF](https://off.zchr.org/) - Browser RPG
 -   [RPGMaker Game Archive](https://archive.org/details/rpgmaker-net-game-archive) - Collection of Games From RPGMaker
